@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c45">
+  <meta name="description" content="دليلك — بوابتك للخدمات والأدلة والحاسبات الذكية والنماذج العملية.">
+  <title>دليلك | كل ما تحتاجه، في مكان واحد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="services.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="دليلك، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 11.5c4.7-2.1 9.1-1.7 13 1.3v20c-3.9-3-8.3-3.4-13-1.3v-20Zm26 0c-4.7-2.1-9.1-1.7-13 1.3v20c3.9-3 8.3-3.4 13-1.3v-20Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 18h2.5m-2.5 5h2.5m11-5h-2.5m2.5 5h-2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">دليلك<span class="brand-period">.</span><small>كل شيء أقرب</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link active" href="#top">الرئيسية</a>
+        <a class="nav-link" href="#categories">استكشف دليلك</a>
+        <a class="nav-link" href="jobs.html">الوظائف</a>
+        <a class="nav-link" href="guides.html">دليل الخدمات</a><a class="nav-link" href="about.html">عن المنصة</a>
+      </nav>
+      <a class="header-cta" href="#categories">اكتشف المنصة <span aria-hidden="true">↙</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-orb orb-one" aria-hidden="true"></div><div class="hero-orb orb-two" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> وجهتك الرقمية لكل يوم</div>
+          <h1>كل ما تحتاجه،<br>في <span>مكان واحد.</span></h1>
+          <p class="hero-description">دليلك إلى الخدمات والمعلومات والأدوات التي تجعل تفاصيل حياتك أسهل. محتوى موثوق، بخطوات واضحة، ومتاح للجميع.</p>
+          <form class="search-box" role="search" id="search-form">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.3 4.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <label class="visually-hidden" for="search-input">عمّ تبحث؟</label>
+            <input id="search-input" type="search" placeholder="عمّ تبحث اليوم؟ اكتب كلمة أو موضوعاً..." autocomplete="off">
+            <button type="submit">ابحث <span aria-hidden="true">←</span></button>
+          </form>
+          <div class="popular-searches"><span>الأكثر بحثاً</span><a href="#categories" data-query="التقديم على الوظائف">التقديم على الوظائف</a><a href="#categories" data-query="حاسبة الميزانية">حاسبة الميزانية</a><a href="#categories" data-query="نماذج جاهزة">نماذج جاهزة</a></div>
+          <p class="search-feedback" id="search-feedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-grid"></div>
+          <div class="art-card card-float-top"><span class="float-icon">✦</span><div><strong>إجابتك أقرب</strong><small>مصادر موثوقة، بلغة واضحة</small></div></div>
+          <div class="guide-illustration">
+            <div class="illustration-sun"></div><div class="illustration-path path-one"></div><div class="illustration-path path-two"></div>
+            <div class="illustration-book"><div class="book-spine"></div><div class="book-shape"><div class="book-glint"></div><div class="book-line line-a"></div><div class="book-line line-b"></div><div class="book-line line-c"></div><div class="book-circle"></div></div></div>
+            <div class="illustration-star star-a">✳</div><div class="illustration-star star-b">✦</div><div class="illustration-spark spark-a"></div><div class="illustration-spark spark-b"></div>
+            <div class="book-label"><span>دليلك</span><span class="label-arrow">↖</span></div>
+          </div>
+          <div class="art-card card-float-bottom"><span class="check-icon">✓</span><div><strong>خطوة بخطوة</strong><small>ابدأ من حيث أنت</small></div></div>
+          <div class="art-caption">معرفة تفيدك <span>·</span> أدوات تساعدك</div>
+        </div>
+        <div class="hero-bottom"><span class="bottom-rule"></span><span>مساحة أكبر لما يهمّك</span></div>
+      </div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="section-kicker"><span></span> اكتشف دليلك</div><h2>ما الذي تبحث عنه؟</h2></div><p>اختر بوابتك، واتخذ خطوتك التالية<br class="desktop-only"> بكل وضوح.</p></div>
+        <div class="category-grid">
+          <a class="category-card card-services" href="#service-directory" data-filter-link="government">
+            <span class="card-index">01 <i></i> استكشف</span><span class="category-icon icon-services"><svg viewBox="0 0 48 48" fill="none"><path d="M9 19.5 24 9l15 10.5v18a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2v-18Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 39.5V26h12v13.5M15 20h5m8 0h5m-18 5h3m14 0h3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+            <h3>الخدمات والأدلة</h3><p>اعرف حقوقك وخدماتك، وتعلّم كيف تنجز معاملاتك بسهولة.</p><span class="card-link">اكتشف الأدلة <span>←</span></span><span class="card-corner">↙</span>
+          </a>
+          <a class="category-card card-career" href="#service-directory" data-filter-link="career">
+            <span class="card-index">02 <i></i> تقدّم</span><span class="category-icon icon-career"><svg viewBox="0 0 48 48" fill="none"><rect x="8" y="15" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M18 15v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4M8 25h32M21 25v4h6v-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>الوظائف والمسار المهني</h3><p>فرص جديدة، ونصائح عملية تساعدك في رسم مستقبلك المهني.</p><span class="card-link">ابدأ مسيرتك <span>←</span></span><span class="card-corner">↙</span>
+          </a>
+          <a class="category-card card-tools" href="#service-directory" data-filter-link="tools">
+            <span class="card-index">03 <i></i> خطّط</span><span class="category-icon icon-tools"><svg viewBox="0 0 48 48" fill="none"><rect x="12" y="7" width="24" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 13h12v7H18zM18.5 26h.1m5.4 0h.1m5.4 0h.1m-11 6h.1m5.4 0h.1m5.4 0h.1M18.5 36h.1m5.4 0h5.4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>الحاسبات الذكية</h3><p>احسب خططك، قارن خياراتك، واتخذ قرارك على بصيرة.</p><span class="card-link">جرّب الحاسبات <span>←</span></span><span class="card-corner">↙</span>
+          </a>
+          <a class="category-card card-daily" href="#service-directory" data-filter-link="daily">
+            <span class="card-index">04 <i></i> أنجز</span><span class="category-icon icon-daily"><svg viewBox="0 0 48 48" fill="none"><rect x="9" y="11" width="30" height="29" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M16 8v7m16-7v7M15 22h18M16 29l2.5 2.5 4-5m3.5 4h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>أدوات الحياة اليومية</h3><p>نظّم مهامك ومصروفاتك واستخدم أدوات تساعدك في تفاصيل يومك.</p><span class="card-link">استكشف الأدوات <span>←</span></span><span class="card-corner">↙</span>
+          </a>
+        </div>
+        <div class="categories-note"><span class="note-spark">✳</span><p>نرتّب لك المعلومة، لتتفرّغ لما يهمّك.</p><a href="#about">تعرّف على دليلك <span>←</span></a></div>
+      </div>
+    </section>
+    <section class="directory-section" id="service-directory">
+      <div class="wrap">
+        <div class="section-heading directory-heading"><div><div class="section-kicker"><span></span> دليلك العملي</div><h2>خدمات وأدوات لحياتك اليومية</h2></div><p>اختر خدمة، أو ابحث عمّا تحتاجه<br class="desktop-only"> لتصل إلى خطوات واضحة ومباشرة.</p></div>
+        <div class="directory-toolbar" aria-label="تصنيفات الخدمات" id="directory-filters">
+          <button class="filter-chip selected" type="button" data-filter="all" aria-pressed="true">الكل <span data-count="all"></span></button>
+          <button class="filter-chip" type="button" data-filter="government" aria-pressed="false">الخدمات الحكومية <span data-count="government"></span></button>
+          <button class="filter-chip" type="button" data-filter="career" aria-pressed="false">الوظائف والتطوير المهني <span data-count="career"></span></button>
+          <button class="filter-chip" type="button" data-filter="tools" aria-pressed="false">الحاسبات والأدوات <span data-count="tools"></span></button>
+          <button class="filter-chip" type="button" data-filter="daily" aria-pressed="false">الحياة اليومية <span data-count="daily"></span></button>
+        </div>
+        <p class="directory-status" id="directory-status" aria-live="polite"></p>
+        <div class="service-grid" id="service-grid"></div>
+        <div class="empty-state" id="empty-state" hidden><span>⌕</span><strong>لم نعثر على نتائج مطابقة</strong><p>جرّب كلمة أخرى أو اختر تصنيفاً مختلفاً.</p><button type="button" id="clear-search">عرض جميع الخدمات</button></div>
+      </div>
+    </section>
+    <section class="service-detail-section" id="service-detail" hidden></section>
+    <section class="about-strip" id="about"><div class="wrap about-inner"><div class="about-mark">د<span>.</span></div><div><div class="section-kicker"><span></span> صُمّم حول احتياجاتك</div><h2>معلومة مفيدة. خطوة أوضح. حياة أسهل.</h2><p>دليلك يجمع ما تحتاجه في تجربة عربية بسيطة، لتصل إلى المعلومة المناسبة عندما تحتاجها.</p></div><a href="#categories" class="about-link" aria-label="استكشف دليلك">↙</a></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="#top">دليلك<span>.</span></a><span>معرفة أقرب إلى حياتك اليومية.</span><nav class="footer-pages" aria-label="روابط معلوماتية"><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="privacy.html">سياسة الخصوصية</a></nav><span>© دليلك 2026</span></div></footer>
+</body>
+</html>
+

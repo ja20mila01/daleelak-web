@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102c45">
+  <meta name="description" content="حاسبات دليلك العملية للراتب والتأمينات والعمر والميزانية الشهرية.">
+  <title>الحاسبات الذكية | دليلك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="tools.css"><script src="tools.js" defer></script>
+</head>
+<body class="tools-page">
+<header class="site-header"><div class="header-inner wrap">
+  <a class="brand" href="index.html#top" aria-label="دليلك، الصفحة الرئيسية"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 11.5c4.7-2.1 9.1-1.7 13 1.3v20c-3.9-3-8.3-3.4-13-1.3v-20Zm26 0c-4.7-2.1-9.1-1.7-13 1.3v20c3.9-3 8.3-3.4 13-1.3v-20Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 18h2.5m-2.5 5h2.5m11-5h-2.5m2.5 5h-2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="brand-name">دليلك<span class="brand-period">.</span><small>كل شيء أقرب</small></span></a>
+  <a class="tools-home" href="index.html#service-directory">الرئيسية <span>←</span></a>
+</div></header>
+<main class="tools-main wrap">
+  <div class="tools-hero"><div><div class="section-kicker"><span></span> أدوات تساعدك على التخطيط</div><h1>الحاسبات الذكية</h1><p>أدخل بياناتك واحصل على نتيجة فورية. الحسابات تتم في متصفحك.</p></div><div class="tools-hero-mark" aria-hidden="true">▦</div></div>
+  <nav class="calculator-nav" aria-label="انتقل إلى الحاسبة"><a href="#salary-calculator">الراتب</a><a href="#gosi-calculator">التأمينات</a><a href="#age-calculator">العمر</a><a href="#budget-calculator">الميزانية</a></nav>
+  <section class="calculator-card" id="salary-calculator"><div class="calculator-heading"><span class="calc-icon gold">ر.س</span><div><h2>حاسبة الراتب</h2><p>قدّر صافي الدخل بعد البدلات والاستقطاعات التي تدخلها.</p></div></div>
+    <form class="calc-form" id="salary-form"><label class="calc-field"><span>الراتب الأساسي الشهري <b>*</b></span><div class="amount-input"><input name="base" type="number" min="0" step="0.01" required inputmode="decimal"><span>ريال</span></div></label><label class="calc-field"><span>البدلات الشهرية <small>(اختياري)</small></span><div class="amount-input"><input name="allowances" type="number" min="0" step="0.01" inputmode="decimal"><span>ريال</span></div></label><label class="calc-field"><span>خصم التأمينات الشهري <small>(اختياري)</small></span><div class="amount-input"><input name="gosiDeduction" type="number" min="0" step="0.01" inputmode="decimal"><span>ريال</span></div></label><label class="calc-field"><span>استقطاعات أخرى شهرياً <small>(اختياري)</small></span><div class="amount-input"><input name="otherDeductions" type="number" min="0" step="0.01" inputmode="decimal"><span>ريال</span></div></label>
+      <p class="calc-note">اترك خانة النسبة فارغة إذا كنت لا تريد احتساب التأمينات. لا تفترض الحاسبة نسبة نظامية.</p><button class="calculate-button" type="submit">احسب صافي الراتب <span>←</span></button><div class="result-box" id="salary-result" aria-live="polite"><span class="result-label">النتيجة</span><strong>أدخل الراتب الأساسي لبدء الحساب</strong></div>
+    </form>
+  </section>
+  <section class="calculator-card" id="gosi-calculator"><div class="calculator-heading"><span class="calc-icon teal">٪</span><div><h2>حاسبة الخصم من التأمينات</h2><p>حساب تقديري بناءً على الأجر والنسبة التي تحددها.</p></div></div>
+    <form class="calc-form" id="gosi-form"><label class="calc-field"><span>الأجر الخاضع للاشتراك <b>*</b></span><div class="amount-input"><input name="wage" type="number" min="0" step="0.01" required inputmode="decimal"><span>ريال</span></div></label><label class="calc-field"><span>نسبة الاشتراك على الموظف <b>*</b></span><div class="amount-input"><input name="rate" type="number" min="0" max="100" step="0.01" required inputmode="decimal"><span>%</span></div></label>
+      <p class="calc-note">تختلف النسبة بحسب فئة المشترك والأنظمة المطبقة. أدخل النسبة التي تنطبق عليك بعد التحقق من حسابك لدى <a href="https://www.gosi.gov.sa/" target="_blank" rel="noopener noreferrer">التأمينات الاجتماعية</a>.</p><button class="calculate-button" type="submit">احسب مبلغ الخصم <span>←</span></button><div class="result-box" id="gosi-result" aria-live="polite"><span class="result-label">النتيجة</span><strong>أدخل الأجر والنسبة لبدء الحساب</strong></div>
+    </form>
+  </section>
+  <section class="calculator-card" id="age-calculator"><div class="calculator-heading"><span class="calc-icon blue">⌁</span><div><h2>حاسبة العمر</h2><p>احسب المدة بين تاريخ الميلاد واليوم أو تاريخ تختاره.</p></div></div>
+    <form class="calc-form" id="age-form"><label class="calc-field"><span>تاريخ الميلاد <b>*</b></span><input name="birthDate" type="date" required></label><label class="calc-field"><span>تاريخ الحساب <small>(افتراضياً اليوم)</small></span><input name="asOf" type="date"></label><button class="calculate-button" type="submit">احسب العمر <span>←</span></button><div class="result-box" id="age-result" aria-live="polite"><span class="result-label">النتيجة</span><strong>اختر تاريخ الميلاد لبدء الحساب</strong></div></form>
+  </section>
+  <section class="calculator-card" id="budget-calculator"><div class="calculator-heading"><span class="calc-icon mint">◫</span><div><h2>حاسبة الميزانية الشهرية</h2><p>اجمع دخلك ومصروفاتك الشهرية وشاهد الرصيد المتبقي.</p></div></div>
+    <form class="calc-form" id="budget-form"><label class="calc-field"><span>إجمالي الدخل الشهري <b>*</b></span><div class="amount-input"><input name="income" type="number" min="0" step="0.01" required inputmode="decimal"><span>ريال</span></div></label><div class="budget-expense-head"><h3>المصروفات الشهرية</h3><button type="button" class="add-expense" id="add-expense"><span>＋</span> إضافة مصروف</button></div><div id="expense-list" class="expense-list"></div><div class="budget-results" aria-live="polite"><div class="budget-stat"><span>إجمالي المصروفات</span><strong id="expense-total">—</strong></div><div class="budget-stat"><span>الرصيد المتبقي</span><strong id="budget-balance">—</strong></div><div class="budget-stat"><span>نسبة الإنفاق من الدخل</span><strong id="budget-ratio">—</strong></div></div><p class="calc-note">تُحسب الأرقام داخل المتصفح، ولا تُحفظ هذه المدخلات.</p></form>
+  </section>
+  <p class="tools-disclaimer">هذه الأدوات للتقدير والتخطيط الشخصي. راجع الجهة المختصة للتفاصيل التي تعتمد على حالتك أو اللوائح المطبقة.</p>
+</main>
+<footer class="cv-footer"><div class="wrap footer-inner"><a class="footer-brand" href="index.html">دليلك<span>.</span></a><span>خطوة أوضح، كل يوم.</span><nav class="footer-pages" aria-label="روابط معلوماتية"><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="privacy.html">سياسة الخصوصية</a></nav><span>© دليلك 2026</span></div></footer>
+</body></html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c45">
+  <meta name="description" content="أنشئ سيرة ذاتية عربية احترافية واطبعها بصيغة PDF مجاناً.">
+  <title>أنشئ سيرتك الذاتية | دليلك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="cv.css">
+  <script src="cv.js" defer></script>
+</head>
+<body class="cv-app">
+  <header class="site-header cv-header"><div class="header-inner wrap">
+    <a class="brand" href="index.html#top" aria-label="دليلك، الرئيسية"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 11.5c4.7-2.1 9.1-1.7 13 1.3v20c-3.9-3-8.3-3.4-13-1.3v-20Zm26 0c-4.7-2.1-9.1-1.7-13 1.3v20c3.9-3 8.3-3.4 13-1.3v-20Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 18h2.5m-2.5 5h2.5m11-5h-2.5m2.5 5h-2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="brand-name">دليلك<span class="brand-period">.</span><small>كل شيء أقرب</small></span></a>
+    <a href="index.html#service-directory" class="cv-home-link">العودة إلى دليلك <span>←</span></a>
+  </div></header>
+  <main class="cv-main wrap">
+    <div class="cv-intro"><div><div class="section-kicker"><span></span> أداة مجانية من دليلك</div><h1>أنشئ سيرتك الذاتية</h1><p>أدخل معلوماتك، اختر قالباً، وشاهد سيرتك تتشكل مباشرة.</p></div><div class="privacy-note"><span>◈</span><span>بياناتك تحفظ محلياً على هذا الجهاز فقط.</span></div></div>
+    <div class="cv-layout">
+      <form id="cv-form" class="cv-form" novalidate>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">01</span><div><h2>المعلومات الشخصية</h2><p>الحقول المميزة بنجمة مطلوبة.</p></div></div>
+          <div class="fields-grid">
+            <label class="field"><span>الاسم الكامل <b>*</b></span><input name="fullName" autocomplete="name" required maxlength="90" placeholder="الاسم كما ترغب بظهوره"></label>
+            <label class="field"><span>المسمى الوظيفي <b>*</b></span><input name="jobTitle" required maxlength="90" placeholder="مثال: أخصائي تسويق"></label>
+            <label class="field"><span>رقم الجوال <b>*</b></span><input name="phone" inputmode="tel" autocomplete="tel" required maxlength="24" placeholder="05xxxxxxxx أو +9665xxxxxxxx"><small class="field-error" data-error="phone"></small></label>
+            <label class="field"><span>البريد الإلكتروني <b>*</b></span><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"><small class="field-error" data-error="email"></small></label>
+            <label class="field"><span>المدينة <b>*</b></span><input name="city" autocomplete="address-level2" required maxlength="60" placeholder="المدينة"></label>
+            <label class="field"><span>رابط LinkedIn <small>(اختياري)</small></span><input name="linkedin" type="url" inputmode="url" maxlength="200" placeholder="https://linkedin.com/in/..."></label>
+          </div>
+        </section>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">02</span><div><h2>الملخص المهني</h2><p>اكتب نبذة قصيرة عن خبرتك وأهدافك.</p></div></div><label class="field"><span class="visually-hidden">الملخص المهني</span><textarea name="summary" rows="4" maxlength="1200" placeholder="لخّص خبرتك ومجالات تميزك وما تسعى إليه..."></textarea></label></section>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">03</span><div><h2>المؤهلات التعليمية</h2><p>أضف مؤهلاتك من الأحدث إلى الأقدم.</p></div></div><div id="education-list" class="repeat-list"></div><button class="add-row" type="button" data-add="education"><span>＋</span> إضافة مؤهل</button></section>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">04</span><div><h2>الخبرات العملية</h2><p>أبرز الأدوار والمسؤوليات ذات الصلة.</p></div></div><div id="experience-list" class="repeat-list"></div><button class="add-row" type="button" data-add="experience"><span>＋</span> إضافة خبرة</button></section>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">05</span><div><h2>المهارات</h2><p>أضف المهارات المناسبة للوظيفة.</p></div></div><div id="skills-list" class="skills-editor"></div><button class="add-row" type="button" data-add="skill"><span>＋</span> إضافة مهارة</button></section>
+        <section class="form-section"><div class="form-section-title"><span class="section-number">06</span><div><h2>الدورات التدريبية</h2><p>أضف الدورات والشهادات ذات الصلة.</p></div></div><div id="course-list" class="repeat-list"></div><button class="add-row" type="button" data-add="course"><span>＋</span> إضافة دورة</button></section>
+      </form>
+      <aside class="preview-column" aria-label="معاينة السيرة الذاتية">
+        <div class="preview-toolbar"><div><h2>المعاينة المباشرة</h2><p>تظهر التغييرات أثناء الكتابة</p></div><button type="button" id="download-pdf" class="download-button"><span>↓</span> تحميل PDF</button></div>
+        <div class="template-picker" role="group" aria-label="قوالب السيرة الذاتية"><span>القالب</span><button type="button" class="template-choice active" data-template="classic" aria-pressed="true">كلاسيكي</button><button type="button" class="template-choice" data-template="modern" aria-pressed="false">عصري</button><button type="button" class="template-choice" data-template="minimal" aria-pressed="false">بسيط</button></div>
+        <p class="pdf-hint">في نافذة الطباعة اختر «حفظ كملف PDF» للحصول على نسخة A4.</p>
+        <div class="paper-stage"><article class="resume-paper template-classic" id="resume-preview" aria-live="polite"></article></div>
+        <div class="preview-footer"><button type="button" class="reset-button" id="reset-cv">مسح البيانات والبدء من جديد</button><span id="save-status" role="status" aria-live="polite">حفظ تلقائي على هذا الجهاز</span></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="cv-footer"><div class="wrap footer-inner"><a class="footer-brand" href="index.html">دليلك<span>.</span></a><span>سيرتك الذاتية، بخطوتك.</span><nav class="footer-pages" aria-label="روابط معلوماتية"><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a><a href="privacy.html">سياسة الخصوصية</a></nav><span>© دليلك 2026</span></div></footer>
+</body>
+</html>
+
